@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lucasmh1.github.io/skyline-zero/sitemap.xml
